@@ -16,12 +16,11 @@ env/
 .ruff_cache/
 .mypy_cache/
 
-# Local vector store & uploaded PDFs
-data/chroma_db/
-data/pdfs/
-
 # Streamlit & IDE files
 .streamlit/secrets.toml
 .vscode/
 .idea/
 .DS_Store
+
+chroma_db/
+pdfs/
