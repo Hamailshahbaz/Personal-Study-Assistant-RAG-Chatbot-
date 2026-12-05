@@ -1,0 +1,58 @@
+[
+  {
+    "question": "What does NLP stand for, and what are two other names it goes by?",
+    "keywords": ["Natural Language Processing", "Computational Linguistics", "Human Language Technologies"],
+    "page": 1,
+    "answerable": true
+  },
+  {
+    "question": "What are the two extra training steps mentioned for modern LLM chatbots besides next-token prediction?",
+    "keywords": ["Instruction-tuning", "RLHF"],
+    "page": 2,
+    "answerable": true
+  },
+  {
+    "question": "What are the three historical stages of machine translation mentioned in the notes?",
+    "keywords": ["Rule-based", "Statistical", "Neural"],
+    "page": 2,
+    "answerable": true
+  },
+  {
+    "question": "In content moderation, what is the difference between a false positive and a false negative?",
+    "keywords": ["false positive", "false negative", "safe", "harmful"],
+    "page": 2,
+    "answerable": true
+  },
+  {
+    "question": "Why is clinical NLP considered high-stakes?",
+    "keywords": ["patient", "health"],
+    "page": 3,
+    "answerable": true
+  },
+  {
+    "question": "On what date did IBM's Watson win Jeopardy?",
+    "keywords": ["February 16, 2011", "2011"],
+    "page": 3,
+    "answerable": true
+  },
+  {
+    "question": "What is a crash blossom, and why does it make NLP difficult?",
+    "keywords": ["headline", "ambiguous"],
+    "page": 4,
+    "answerable": true
+  },
+  {
+    "question": "What does the French phrase 'L'avocat général' actually mean instead of 'the general avocado'?",
+    "keywords": ["attorney general"],
+    "page": 5,
+    "answerable": true
+  },
+  {
+    "question": "Who won the FIFA World Cup in 2018?",
+    "answerable": false
+  },
+  {
+    "question": "What is the boiling point of water at sea level in Celsius?",
+    "answerable": false
+  }
+]

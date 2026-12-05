@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local vector store & uploaded PDFs
+data/chroma_db/
+data/pdfs/
+
+# Streamlit & IDE files
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
